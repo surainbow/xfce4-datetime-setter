@@ -7,8 +7,9 @@ xfce_datetime_c_args = [
   '-DHAVE_CONFIG_H',
 ]
 
-xfce_datetime_deps = [
+xfce_datetime_deps = common_deps + [
   libxfce4ui_dep,
+  dependency('libxfce4util-1.0'),
 ]
 
 resource_data = files(
